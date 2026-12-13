@@ -1,0 +1,14 @@
+{
+  "Version": "v5_6_ru",
+  "Source": "https://models.silero.ai/models/tts/ru/v5_6_ru.pt",
+  "Bytes": 147664410,
+  "Sha256": "04cc9b1d08ce38bcaa9d02c488d80d3e6806d17f7eaa7c95982f36a3cbf50b2e",
+  "DefaultSpeaker": "eugene",
+  "SampleRate": 24000,
+  "CpuThreads": 2,
+  "RuntimeDownloads": false,
+  "License": "CC-NC-BY; see official repository license",
+  "Documentation": "https://github.com/snakers4/silero-models",
+  "HashMeaning": "Pinned artifact identity; not an authenticated publisher signature",
+  "InstalledUtc": "2026-12-13T14:30:40.1432044Z"
+}

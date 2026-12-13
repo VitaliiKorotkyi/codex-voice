@@ -1,0 +1,23 @@
+{
+  "Version": "voice-upgrade-2026-12-13",
+  "VerifiedUtc": "2026-12-13T14:33:41.7961130Z",
+  "UnitTestsPassed": 124,
+  "PythonDependencies": "pip check passed",
+  "Voice": "Silero v5_6_ru, Eugene, local CPU",
+  "Recognition": "Vosk local",
+  "SileroColdLoadMs": 16868,
+  "SileroWarmFirstChunkMs": 109,
+  "SileroWarmSynthesisMs": 661,
+  "SileroGeneratedAudioSeconds": 5.987,
+  "ShortAnswerHighEffortMs": 18607.6,
+  "ShortAnswerLowEffortMs": 2331.4,
+  "LatencySampleCount": 2,
+  "LatencyGuarantee": false,
+  "CalculatorLaunchCommandMs": 280,
+  "AudioOutput24000Hz": "opened without playback",
+  "IndependentReviews": "transport/controller, TTS, desktop integration",
+  "LiveUpgradedVoiceVerified": false,
+  "LiveBlocker": "Previous process must be stopped by user in Windows session and launched again",
+  "AdminOrUnrestrictedPermissionsEnabled": false,
+  "FreeGiB": 38.307
+}

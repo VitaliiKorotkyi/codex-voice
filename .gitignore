@@ -1,0 +1,19 @@
+# Environment and heavy assets
+.venv/
+__pycache__/
+*.pyc
+
+# Models and tools (large, separate licences)
+models/*
+!models/silero-asset.json
+!models/SILERO-MODEL.md
+tools/
+
+# Runtime state and logs
+state/
+samples/
+STOPPED.json
+
+# Windows shortcuts / local artifacts
+*.lnk
+*.lnk.disabled-backup
